@@ -1,0 +1,194 @@
+{
+  "title": "The Time Zone Trainwreck",
+  "hook": "One tiny minute broke global time zones!",
+  "language": "English",
+  "targetSeconds": 60,
+  "clipSeconds": 10,
+  "resolution": "360p",
+  "masterPrompt": "Vertical 9:16 (1080x1920) stylized low-poly 3D environment designed as a clean video background for a 2D stickman animated short. Crisp, modern geometric architecture with smooth pastel-and-contrast color palette, soft global illumination, subtle ambient occlusion, and clear depth separation between foreground ground plane and background scenery. Keep the center and lower-middle ground area open and uncluttered so 2D stickman characters can be layered on top later. Smooth, steady cinematic camera movement (slow dolly-in, gentle pan, or subtle parallax tracking shot) with natural ambient motion only. Consistent visual style, lighting direction, and geometry across all 10-second clips at 360p. No human characters, no stickmen, no people, no hands, no faces, no text, no subtitles, no watermarks, no UI overlays.",
+  "palette": {
+    "bg": "#581845",
+    "ground": "#900C3F",
+    "text": "#FFC300",
+    "accent": "#DAF7A6"
+  },
+  "characters": [
+    {
+      "id": "c1",
+      "name": "Stickman Station Master",
+      "color": "#900C3F",
+      "hat": "tophat",
+      "prop": "none"
+    },
+    {
+      "id": "c2",
+      "name": "Puzzled Panda Stickman",
+      "color": "#DAF7A6",
+      "hat": "none",
+      "prop": "phone"
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "seconds": 10,
+      "background": {
+        "sky": "indoor",
+        "elements": [
+          "clock",
+          "desk",
+          "building",
+          "window"
+        ]
+      },
+      "cast": [
+        {
+          "characterId": "c1",
+          "x": 50,
+          "pose": "stand",
+          "expression": "neutral",
+          "facing": "right"
+        }
+      ],
+      "subtitle": "A sleepy station master just wanted to catch his train.",
+      "transition": "fade",
+      "imagePrompt": "Vertical 9:16 (1080x1920) stylized low-poly 3D environment static starting frame, crisp lighting, open center ground area, train station interior with giant clock, no human characters, no text",
+      "frameToVideoPrompt": "Animate from the provided starting frame (10s, 360p, 9:16): keep exact low-poly 3D geometry and lighting consistent, slow smooth dolly-in camera, natural ambient motion only, no human characters, no text"
+    },
+    {
+      "id": 2,
+      "seconds": 10,
+      "background": {
+        "sky": "indoor",
+        "elements": [
+          "clock",
+          "table",
+          "lamp"
+        ]
+      },
+      "cast": [
+        {
+          "characterId": "c1",
+          "x": 50,
+          "pose": "jump",
+          "expression": "surprised",
+          "facing": "left"
+        }
+      ],
+      "subtitle": "He casually nudged the giant clock hand forward by one minute.",
+      "transition": "zoom",
+      "imagePrompt": "Vertical 9:16 (1080x1920) stylized low-poly 3D environment static starting frame, crisp lighting, open center ground area, control room with massive glowing clock, no human characters, no text",
+      "frameToVideoPrompt": "Animate from the provided starting frame (10s, 360p, 9:16): keep exact low-poly 3D geometry and lighting consistent, gentle pan camera, natural ambient motion only, no human characters, no text"
+    },
+    {
+      "id": 3,
+      "seconds": 10,
+      "background": {
+        "sky": "day",
+        "elements": [
+          "building",
+          "road",
+          "car",
+          "cloud"
+        ]
+      },
+      "cast": [
+        {
+          "characterId": "c2",
+          "x": 30,
+          "pose": "think",
+          "expression": "scared",
+          "facing": "right"
+        }
+      ],
+      "subtitle": "Suddenly, international time zones started shifting in reverse!",
+      "transition": "slide",
+      "imagePrompt": "Vertical 9:16 (1080x1920) stylized low-poly 3D environment static starting frame, crisp lighting, open center ground area, modern city skyline with distorted digital buildings, no human characters, no text",
+      "frameToVideoPrompt": "Animate from the provided starting frame (10s, 360p, 9:16): keep exact low-poly 3D geometry and lighting consistent, slow parallax tracking shot, natural ambient motion only, no human characters, no text"
+    },
+    {
+      "id": 4,
+      "seconds": 10,
+      "background": {
+        "sky": "sunset",
+        "elements": [
+          "tree",
+          "mountain",
+          "house"
+        ]
+      },
+      "cast": [
+        {
+          "characterId": "c2",
+          "x": 70,
+          "pose": "fall",
+          "expression": "surprised",
+          "facing": "left"
+        }
+      ],
+      "subtitle": "Pandas were literally born yesterday and breakfast was served at midnight.",
+      "transition": "fade",
+      "imagePrompt": "Vertical 9:16 (1080x1920) stylized low-poly 3D environment static starting frame, crisp lighting, open center ground area, surreal landscape under sunset sky, no human characters, no text",
+      "frameToVideoPrompt": "Animate from the provided starting frame (10s, 360p, 9:16): keep exact low-poly 3D geometry and lighting consistent, slow smooth dolly-in camera, natural ambient motion only, no human characters, no text"
+    },
+    {
+      "id": 5,
+      "seconds": 10,
+      "background": {
+        "sky": "indoor",
+        "elements": [
+          "desk",
+          "table",
+          "window",
+          "lamp"
+        ]
+      },
+      "cast": [
+        {
+          "characterId": "c1",
+          "x": 50,
+          "pose": "cry",
+          "expression": "sad",
+          "facing": "right"
+        }
+      ],
+      "subtitle": "Geography teachers all over the globe collectively fainted.",
+      "transition": "zoom",
+      "imagePrompt": "Vertical 9:16 (1080x1920) stylized low-poly 3D environment static starting frame, crisp lighting, open center ground area, classroom interior with spinning globe, no human characters, no text",
+      "frameToVideoPrompt": "Animate from the provided starting frame (10s, 360p, 9:16): keep exact low-poly 3D geometry and lighting consistent, gentle pan camera, natural ambient motion only, no human characters, no text"
+    },
+    {
+      "id": 6,
+      "seconds": 10,
+      "background": {
+        "sky": "night",
+        "elements": [
+          "stars",
+          "moon",
+          "clock"
+        ]
+      },
+      "cast": [
+        {
+          "characterId": "c1",
+          "x": 50,
+          "pose": "shrug",
+          "expression": "neutral",
+          "facing": "right"
+        },
+        {
+          "characterId": "c2",
+          "x": 70,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "subtitle": "Never mess with the clock hand unless you want yesterday back.",
+      "transition": "fade",
+      "imagePrompt": "Vertical 9:16 (1080x1920) stylized low-poly 3D environment static starting frame, crisp lighting, open center ground area, starry night sky with giant floating pocket watch, no human characters, no text",
+      "frameToVideoPrompt": "Animate from the provided starting frame (10s, 360p, 9:16): keep exact low-poly 3D geometry and lighting consistent, slow smooth dolly-in camera, natural ambient motion only, no human characters, no text"
+    }
+  ],
+  "totalSeconds": 60
+}

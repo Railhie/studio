@@ -1,0 +1,240 @@
+{
+  "styles": [
+    {
+      "id": "2d-stickman",
+      "name": "2D Stickman",
+      "needsBlender": false,
+      "description": "Remotion lang, SVG stickman. Walang Blender."
+    },
+    {
+      "id": "3d-stickman",
+      "name": "3D Stickman",
+      "needsBlender": true,
+      "description": "Blender + Remotion. Stickman ang mga tao, simpleng 3D na mundo."
+    },
+    {
+      "id": "3d-lowpoly",
+      "name": "3D Low Poly",
+      "needsBlender": true,
+      "description": "Blender + Remotion. Bahay, furniture, kalikasan, at blocky na mga tao."
+    },
+    {
+      "id": "flow-prompts",
+      "name": "Google Flow Prompts",
+      "needsBlender": false,
+      "mode": "prompts",
+      "description": "Walang Blender o Remotion. Gagawa si Gemini ng script at 10-second clip prompts na ipa-paste mo sa Google Flow (Veo)."
+    }
+  ],
+  "niches": [
+    {
+      "id": "village",
+      "name": "Village",
+      "styles": [
+        "2d-stickman",
+        "3d-stickman",
+        "3d-lowpoly"
+      ],
+      "hint": "Payapang baryo: bahay kubo, puno, palayan, ilog, tulay, mga taganayon."
+    },
+    {
+      "id": "city",
+      "name": "City",
+      "styles": [
+        "2d-stickman",
+        "3d-stickman",
+        "3d-lowpoly"
+      ],
+      "hint": "Lungsod: building, kalsada, kotse, ilaw, tindahan, istasyon."
+    },
+    {
+      "id": "farm",
+      "name": "Farm",
+      "styles": [
+        "2d-stickman",
+        "3d-stickman",
+        "3d-lowpoly"
+      ],
+      "hint": "Bukid: barn, hayop, traktora, taniman, bakod, windmill."
+    },
+    {
+      "id": "school",
+      "name": "School",
+      "styles": [
+        "2d-stickman",
+        "3d-stickman",
+        "3d-lowpoly"
+      ],
+      "hint": "Paaralan: classroom, lamesa, blackboard, playground, estudyante at guro."
+    },
+    {
+      "id": "interior",
+      "name": "Interior / Furniture",
+      "styles": [
+        "2d-stickman",
+        "3d-stickman",
+        "3d-lowpoly"
+      ],
+      "hint": "Loob ng bahay: sofa, kama, mesa, lampara, kusina, mga gamit sa kwarto."
+    },
+    {
+      "id": "fantasy",
+      "name": "Fantasy",
+      "styles": [
+        "2d-stickman",
+        "3d-stickman",
+        "3d-lowpoly"
+      ],
+      "hint": "Kastilyo, dragon, mage, kagubatan na may mahika, kayamanan."
+    },
+    {
+      "id": "horror",
+      "name": "Horror",
+      "styles": [
+        "2d-stickman",
+        "3d-stickman",
+        "3d-lowpoly"
+      ],
+      "hint": "Madilim at nakakatakot pero hindi graphic: lumang bahay, hamog, anino, kakaibang tunog."
+    },
+    {
+      "id": "comedy",
+      "name": "Comedy",
+      "styles": [
+        "2d-stickman",
+        "3d-stickman",
+        "3d-lowpoly"
+      ],
+      "hint": "Nakakatawa, exaggerated na galaw, malinaw na punchline sa dulo."
+    },
+    {
+      "id": "moral",
+      "name": "Moral Story",
+      "styles": [
+        "2d-stickman",
+        "3d-stickman",
+        "3d-lowpoly"
+      ],
+      "hint": "May malinaw na aral sa dulo, madaling intindihin ng lahat ng edad."
+    },
+    {
+      "id": "plot-twist",
+      "name": "Plot-Twist Story",
+      "styles": [
+        "2d-stickman",
+        "3d-stickman",
+        "3d-lowpoly"
+      ],
+      "hint": "Looping 60-70s, hook sa unang 3 segundo, twist sa dulo na bumabalik sa simula."
+    },
+    {
+      "id": "what-if",
+      "name": "What-If Story",
+      "styles": [
+        "2d-stickman",
+        "3d-stickman",
+        "3d-lowpoly"
+      ],
+      "hint": "Misteryosong bagay o patakaran na may mga resulta. Maikling clips, may narrator."
+    },
+    {
+      "id": "blocky-town",
+      "name": "Blocky Town Story (Roblox-style)",
+      "styles": [
+        "3d-lowpoly"
+      ],
+      "hint": "Blocky na laruang tao sa 3D na bayan, may narrator at captions na isang salita kada beses. Original ang mga character, walang Roblox logo o outfit."
+    },
+    {
+      "id": "horror-folklore",
+      "name": "Horror Folklore / Monster Legends",
+      "styles": [
+        "2d-stickman"
+      ],
+      "hint": "Mga alamat ng halimaw (Pinoy folklore), flat 2D na istilo, 60-80s, may horror sound effects."
+    },
+    {
+      "id": "geography",
+      "name": "Geography / 3D Maps",
+      "styles": [
+        "3d-stickman"
+      ],
+      "hint": "Mga mapa, hangganan, bundok, ilog, bansa. Tama dapat ang mga fact."
+    },
+    {
+      "id": "history",
+      "name": "History",
+      "styles": [
+        "3d-stickman"
+      ],
+      "hint": "Muling paglalahad ng kasaysayan. Tama dapat ang mga fact at petsa."
+    },
+    {
+      "id": "science",
+      "name": "Science Explainer",
+      "styles": [
+        "3d-stickman"
+      ],
+      "hint": "Simpleng paliwanag ng agham gamit ang 3D. Tama dapat ang mga fact."
+    },
+    {
+      "id": "ai-drama",
+      "name": "AI Drama (Realistic)",
+      "styles": [
+        "flow-prompts"
+      ],
+      "hint": "Realistic na live-action na drama para sa Google Flow. Mga genre: Revenge, Horror, Romance, Mafia/Crime, Family Drama, Rags to Riches, Fantasy, Sci-Fi, Comedy, Mystery/Thriller, School/Teen, Supernatural, Historical, Magic. Ang mga tao ay nag-uusap sa isa't isa.",
+      "styleLock": "Photorealistic live-action cinematic look, real-world lighting and lens choices, never cartoon or game-engine rendering; vertical 9:16."
+    },
+    {
+      "id": "pov-3d",
+      "name": "POV 3D Story",
+      "styles": [
+        "flow-prompts"
+      ],
+      "hint": "First-person na 'POV: you...' na kwento. Ang camera ang mata ng viewer, at nakatingin sa lens ang ibang characters. Mga halimbawa: ang bagong empleyado, ang huling pasahero, ang guard na may nakita, isang patakarang bawal labagin.",
+      "styleLock": "First-person point-of-view 3D animated film, stylized game-cinematic look: the camera is the viewer's eyes at eye level with natural head bob, breathing sway, and small look-around turns; the viewer's own hands and forearms appear at the bottom of the frame (same skin tone, sleeves, and accessories in every clip) and interact with props; other characters are rounded stylized 3D with expressive faces and look straight into the lens; rich materials, soft cinematic lighting with contact shadows; the viewer's face is never shown; vertical 9:16."
+    },
+    {
+      "id": "anime-ghibli",
+      "name": "Anime Ghibli-style",
+      "promptName": "Hand-painted Pastoral Anime",
+      "styles": [
+        "flow-prompts"
+      ],
+      "hint": "Mahinahon, hand-painted na slice-of-life fantasy: maliit na bayan, hangin, pagkain, kalikasan, mababait na espiritu, mahabang katahimikan. Original na characters lang. Hindi kailanman babanggitin ang Studio Ghibli o ang mga pelikula nito.",
+      "styleLock": "Hand-painted 2D animation in a gentle pastoral fantasy style: lush watercolor and gouache backgrounds with soft cloud skies, detailed grass, trees, and wooden houses; characters drawn as soft hand-inked cel animation with simple round faces, small dot or oval eyes, warm natural skin tones, and flat soft shading; slow, calm camera drifts and pans; warm golden-hour or soft overcast light; light wind moving hair, leaves, and cloth; subtle film grain; vertical 9:16."
+    },
+    {
+      "id": "anime",
+      "name": "Anime (Action / Drama / Romance)",
+      "styles": [
+        "flow-prompts"
+      ],
+      "hint": "Dynamic na anime: action, isekai, romance, sports, mecha, mystery, comedy, dark fantasy. Original na cast at mundo lang, hindi graphic ang laban, at bawat kwento ay may isang power o patakaran.",
+      "styleLock": "Modern high-budget anime, 2D cel-shaded animation with clean confident line art: expressive large eyes with highlights, sharp hair shapes, dramatic cel shading and rim light, painted detailed backgrounds, fast dynamic camera with low angles and tracking shots, speed lines, impact frames, smear frames, glowing energy and particle effects where the story needs them, saturated cinematic color grading, vertical 9:16."
+    }
+  ],
+  "allowCustomNiche": true,
+  "videoFormat": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "safeZone": {
+      "topPercent": 14,
+      "bottomPercent": 20,
+      "sidePercent": 6
+    },
+    "rules": [
+      "Hook sa unang 3 segundo",
+      "Captions: isang salita kada beses",
+      "Mga tao ay stickman o blocky lang, walang realistic na tao"
+    ]
+  },
+  "voiceLanguages": [
+    "English",
+    "Tagalog",
+    "Taglish",
+    "Korean"
+  ]
+}
