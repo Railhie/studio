@@ -165,9 +165,12 @@ Return ONLY JSON in exactly this shape:
     }
     if (!plan) throw lastErr;
 
-    const dir = path.join(process.cwd(), "output");
-    fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, "project.json"), JSON.stringify(plan, null, 2));
+    // Save lang sa local laptop, skip kapag nasa Vercel (read-only disk)
+    if (!process.env.VERCEL) {
+      const dir = path.join(process.cwd(), "output");
+      fs.mkdirSync(dir, { recursive: true });
+      fs.writeFileSync(path.join(dir, "project.json"), JSON.stringify(plan, null, 2));
+    }
 
     return Response.json({ plan });
   } catch (e) {
